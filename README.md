@@ -1,6 +1,6 @@
 # iLogic Rules: A Practical Automation Library for Autodesk Inventor
 
-<!-- add image: ![Hero infographic](images/hero-infographic.png) -->
+![Hero infographic](images/hero-infographic.png)
 <!-- Hero poster: CHALLENGE / SOLUTION / IMPACT. Left: repetitive checks and lookups done by hand in Inventor. Centre: drop-in rules for part, assembly, drawing and validation work. Right: 11 rules implemented, 100-rule roadmap. -->
 
 Every Inventor team has an unwritten list of chores. Check that the chamfers match the edge-break standard. Set the right K-factor before bending sheet metal. Type the mass into the iProperties. Look up the bolt torque. Decide whether each component is make or buy. Fill the title block. Export forty drawings to PDF with sensible names. Make sure nobody saved a part with material "Generic".
@@ -74,7 +74,7 @@ flowchart TD
     W --> R
 ```
 
-<!-- add image: ![Rule anatomy infographic](images/rule-anatomy-infographic.png) -->
+![Rule anatomy infographic](images/rule-anatomy-infographic.png)
 <!-- Infographic: anatomy of a rule as a vertical stack (configure -> guard -> scan -> evaluate -> report/fix), with the four implemented categories and their rule counts beside it. -->
 
 The rules are grouped into folders by area, and Inventor searches sub-folders of its external rule directory, so the whole library can be pointed at directly without copying files around.
